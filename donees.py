@@ -26,3 +26,11 @@ def sauvegarder(liste):
     """Écrit toute la liste dans le fichier."""
     with open(FICHIER, "w", encoding="utf-8") as f:
         json.dump(liste, f, indent=2, ensure_ascii=False)
+
+
+def ajouter(conversion):
+    """Ajoute une conversion (dict venant de api.convertir) avec la date, puis sauvegarde."""
+    liste = charger()
+    conversion["date"] = datetime.now().strftime("%Y-%m-%d %H:%M")
+    liste.append(conversion)
+    sauvegarder(liste)

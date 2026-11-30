@@ -5,5 +5,5 @@ Il utilise api.py (taux de change) et donnees.py (historique).
 """
 
 import api
-import donnees
+import donees
 
