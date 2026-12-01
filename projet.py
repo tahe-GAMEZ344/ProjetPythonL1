@@ -30,12 +30,12 @@ def faire_conversion():
     cible = input("Monnaie du pays de destination (ex: USD, MAD, XOF) : ").strip().upper()
     if not cible:
         print("Vous devez entrer une monnaie.")
-        return
+        return None
 
     resultat = api.convertir(montant, base, cible)
     if resultat is None:
         print("La conversion a échoué. Rien n'a été enregistré.")
-        return
+        return None
 
     print(f"\n{resultat['montant']} {resultat['base']} = "
           f"{resultat['resultat']} {resultat['cible']} (taux : {resultat['taux']})")
@@ -46,7 +46,7 @@ def afficher_historique():
     liste = donees.charger()
     if not liste:
         print("Aucune conversion enregistrée pour l'instant.")
-        return
+        return None
 
     print(f"\n--- Historique ({len(liste)} conversion(s)) ---")
     for c in liste:
