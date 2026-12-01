@@ -26,7 +26,7 @@ def faire_conversion():
     if montant is None:
         return
 
-    base = input("Votre monnaie (ex: EUR) [EUR] : ").strip().upper() or "EUR"
+    base = input("Votre monnaie (ex: TND,EUR,...) [EUR] : ").strip().upper() or "EUR"
     cible = input("Monnaie du pays de destination (ex: USD, MAD, XOF) : ").strip().upper()
     if not cible:
         print("Vous devez entrer une monnaie.")
