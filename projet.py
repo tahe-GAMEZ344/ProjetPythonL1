@@ -54,7 +54,7 @@ def afficher_historique():
               f"{c['resultat']} {c['cible']} (taux {c['taux']})")
 
 
-"""def main():
+def main():
     while True:
         print("\n=== Envoyer de l'argent à ma famille ===")
         print("1. Faire une conversion")
@@ -75,4 +75,3 @@ def afficher_historique():
 
 if __name__ == "__main__":
     main()
-"""
